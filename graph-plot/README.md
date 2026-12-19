@@ -1,7 +1,5 @@
 # This is GraphPlot.
 
----
-
 ## What is GraphPlot?
 
 **GraphPlot** is a simple python script that renders a graph of any polynomial function.
@@ -12,17 +10,13 @@ Features include:
 - Adjustable *x-step*
 - Adjustable colors
 
----
-
 ## Purpose
 
 I am making **GraphPlot** to achieve a few things:
 
-1. Learn the basics of *matplotlib.pyplot*.
+1. Learn the basics of ```matplotlib.pyplot```.
 2. Demonstrate my learnings by creating an interactive, applicable script.
 3. Improve my Markdown skills by creating this ```README.md``` file.
-
----
 
 ## What I learned
 
@@ -50,5 +44,5 @@ I also learned how to use **Markdown**:
 I plan on expanding my ```matplotlib``` knowledge by creating other projects or adding new features to **GraphPlot**.
 
 Thank you.
-
+---
 ###### 12/19/2026
