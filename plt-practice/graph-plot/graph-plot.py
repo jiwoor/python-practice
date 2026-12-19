@@ -17,4 +17,8 @@ def polynomial_plot(*args, xi=-10, xf=10, cont=True, dx=0.01, color='b'):
     plt.plot(xlist, ylist, f'{color}{line}') 
     plt.show()
 
-polynomial_plot(1, 2, 0, 4)
+cfs = tuple(map(int, input("Enter the coefficients of the polynomial (highest degree first): ").split(',')))
+bounds = input("Enter x-bounds: ").split(',')
+xi = float(bounds[0])
+xf = float(bounds[1])
+polynomial_plot(*cfs, xi=xi, xf=xf)
