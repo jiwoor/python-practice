@@ -44,5 +44,6 @@ I also learned how to use **Markdown**:
 I plan on expanding my ```matplotlib``` knowledge by creating other projects or adding new features to **GraphPlot**.
 
 Thank you.
+
 ---
 ###### 12/19/2026
