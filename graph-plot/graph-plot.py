@@ -1,3 +1,4 @@
+# Polynomial graph plotter
 import matplotlib.pyplot as plt
 
 # def linear_plot(m, b, xi, xf, cont=False, dx=1, color='b'):
